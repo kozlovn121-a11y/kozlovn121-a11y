@@ -27,6 +27,6 @@ Designing and modernizing a **satellite communication system** based on the **3G
 
 ## 📫 Contact
 
-- **GitHub:** [@your-username](https://github.com/your-username)
+- **GitHub:** [@kozlovn121-a11y](https://github.com/kozlovn121-a11y)
 
 > Currently reachable via GitHub only.
