@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Nikita 👋
 
-<!--
-**kozlovn121-a11y/kozlovn121-a11y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**IT Engineer · Infocommunications & IoT · 24 y.o.**
 
-Here are some ideas to get you started:
+I work at the intersection of low-level software and hardware — from drivers and network stacks to SoC/FPGA and satellite communication systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Currently Working On
+
+Designing and modernizing a **satellite communication system** based on the **3GPP** standard.
+
+---
+
+## 🛠 Tools & Technologies
+
+**Languages**
+`C` · `C++` · `Rust` · `Verilog` · `VHDL` · `Python`
+
+**Tools**
+- **Vivado** — HDL design & FPGA
+- **MATLAB** — analysis, modeling, testing
+- **PyCharm** — Python & machine learning
+- **IDEs** for C/C++ (CLion, VS Code, etc.)
+
+---
+
+## 📫 Contact
+
+- **GitHub:** [@your-username](https://github.com/your-username)
+
+> Currently reachable via GitHub only.
